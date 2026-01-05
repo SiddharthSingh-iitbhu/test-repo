@@ -9,7 +9,7 @@ const app = express();
 app.use(cors()); 
 app.use(express.json());
 
-mongoose.connect("mongodb+srv://sideagleye_db_user:sidkvv20@cluster0.wbz7xye.mongodb.net/FlagIt!!!");
+mongoose.connect("");
 const JWT_SECRET = "sid123";
 
 app.post("/signin", async function (req, res) {
